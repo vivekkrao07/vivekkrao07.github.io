@@ -1,0 +1,117 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4131 >>
+stream
+BT /F2 26 Tf 0.12 0.18 0.28 rg 40 790 Td (VIVEK RAO S M) Tj ET
+BT /F1 11 Tf 0.12 0.18 0.28 rg 40 763 Td (Software development   /   Computer vision   /   Machine learning) Tj ET
+BT /F2 10 Tf 0.02 0.32 0.55 rg 40 736 Td (vivekkrao07.github.io) Tj ET
+BT /F2 10 Tf 0.02 0.32 0.55 rg 202 736 Td (GitHub / vivekkrao07) Tj ET
+BT /F2 10 Tf 0.02 0.32 0.55 rg 368 736 Td (LinkedIn / Vivek Rao) Tj ET
+BT /F2 11 Tf 0.02 0.30 0.43 rg 40 701 Td (EDUCATION) Tj ET
+0.62 0.76 0.81 RG 40 693 m 555 693 l S
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 672 Td (B.Tech in Computer Science and Engineering) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 654 Td (SRM Institute of Science and Technology, Ramapuram | CGPA 9.38 / 10) Tj ET
+BT /F2 11 Tf 0.02 0.30 0.43 rg 40 614 Td (TECHNICAL SKILLS) Tj ET
+0.62 0.76 0.81 RG 40 606 m 555 606 l S
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 586 Td (Languages) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 178 586 Td (Java, Python, JavaScript, TypeScript, SQL) Tj ET
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 564 Td (Web and databases) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 178 564 Td (React, Spring Boot, FastAPI, Flask, Node.js, MySQL, SQLite, REST APIs) Tj ET
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 542 Td (Data and vision) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 178 542 Td (Pandas, NumPy, scikit-learn, OpenCV, MediaPipe, Git) Tj ET
+BT /F2 11 Tf 0.02 0.30 0.43 rg 40 503 Td (SELECTED PROJECTS) Tj ET
+0.62 0.76 0.81 RG 40 495 m 555 495 l S
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 474 Td (AgriVision Pro) Tj ET
+BT /F1 9.5 Tf 0.12 0.18 0.28 rg 191 474 Td (React, FastAPI, Transformers) Tj ET
+BT /F2 10 Tf 0.02 0.32 0.55 rg 510 474 Td (Source) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 455 Td (Connected a React image upload form to a FastAPI endpoint for wheat leaf classification.) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 438 Td (Added lazy model loading and separated the low-memory upload demo from CPU inference.) Tj ET
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 412 Td (Exercise Tracker) Tj ET
+BT /F1 9.5 Tf 0.12 0.18 0.28 rg 191 412 Td (Python, OpenCV, MediaPipe) Tj ET
+BT /F2 10 Tf 0.02 0.32 0.55 rg 510 412 Td (Source) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 393 Td (Used body landmarks to track elbow and knee angles and count curls and squats.) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 376 Td (Built an interactive angle simulator so visitors can test the counting logic without a camera.) Tj ET
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 350 Td (TaskFlow) Tj ET
+BT /F1 9.5 Tf 0.12 0.18 0.28 rg 191 350 Td (React, Java, Spring Boot) Tj ET
+BT /F2 10 Tf 0.02 0.32 0.55 rg 510 350 Td (Source) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 331 Td (Built a task manager with a React front end and a Spring Boot REST API.) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 314 Td (Created a browser edition with search, editing and local persistence for quick testing.) Tj ET
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 288 Td (Student Risk) Tj ET
+BT /F1 9.5 Tf 0.12 0.18 0.28 rg 191 288 Td (Python, Flask, scikit-learn) Tj ET
+BT /F2 10 Tf 0.02 0.32 0.55 rg 510 288 Td (Source) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 269 Td (Processed eight academic and behavioral inputs for a grade-based risk classifier.) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 252 Td (Built a separate browser demo that compares nine similar records in a 395-row dataset.) Tj ET
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 226 Td (Network Monitor) Tj ET
+BT /F1 9.5 Tf 0.12 0.18 0.28 rg 191 226 Td (Python, JavaScript) Tj ET
+BT /F2 10 Tf 0.02 0.32 0.55 rg 510 226 Td (Source) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 206 Td (Visualized latency, packet loss and bandwidth in Python. Added a browser test that charts ten HTTP ) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 190 Td (response times and reports failed requests.) Tj ET
+BT /F2 11 Tf 0.02 0.30 0.43 rg 40 147 Td (TRAINING AND CERTIFICATIONS) Tj ET
+0.62 0.76 0.81 RG 40 139 m 555 139 l S
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 118 Td (Full Stack Developer) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 178 118 Td (Apollo Computer Education | 2025) Tj ET
+BT /F2 11 Tf 0.12 0.18 0.28 rg 40 96 Td (Basics of ML Algorithms and Model Evaluation) Tj ET
+BT /F1 10 Tf 0.12 0.18 0.28 rg 40 78 Td (NPTEL | 2025) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [40 732 155 751] /Border [0 0 0] /A << /S /URI /URI (https://vivekkrao07.github.io/) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [202 732 312 751] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivekkrao07) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [368 732 478 751] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/vivek-rao-aa278b289) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [510 470 555 490] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivekkrao07/AgriVision-Pro) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [510 408 555 428] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivekkrao07/AI-Exercise-Tracker) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [510 346 555 366] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivekkrao07/TaskFlow) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [510 284 555 303] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivekkrao07/DROP-OUT-PREDICTION) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [510 222 555 241] /Border [0 0 0] /A << /S /URI /URI (https://github.com/vivekkrao07/Real-Time-Network-Monitor) >> >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000314 00000 n 
+0000000384 00000 n 
+0000000459 00000 n 
+0000004641 00000 n 
+0000004784 00000 n 
+0000004928 00000 n 
+0000005089 00000 n 
+0000005249 00000 n 
+0000005414 00000 n 
+0000005568 00000 n 
+0000005733 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+5904
+%%EOF
